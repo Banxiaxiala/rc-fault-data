@@ -1,0 +1,20 @@
+# 依赖与编译产物
+target/
+bin/
+data/
+pub/
+node_modules/
+__pycache__/
+*.pdb
+
+# 客户端运行时生成的东西（不属于仓库）
+local-index.json
+local-index.json.prev
+manifest.prev.json
+data-version.json
+cache/
+tmp/
+trash/
+.data.bak/
+.data.new/
+update-config.json

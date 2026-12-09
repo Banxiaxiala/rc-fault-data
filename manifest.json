@@ -1,0 +1,113 @@
+{
+  "appVersion": "6",
+  "generatedAt": "2026-12-09T03:14:48Z",
+  "packs": [
+    {
+      "deps": [],
+      "files": [
+        {
+          "hash": "sha256:0f2389c6b3786d362765a094c331a918409f257338c1b6542294ea243509ed20",
+          "path": "cases.json",
+          "size": 20610
+        },
+        {
+          "hash": "sha256:b346a10f678eefe04d6be6cfcbc9cbbf82a964edf4ce347d8c7e28ec979d29f7",
+          "path": "faults.json",
+          "size": 15340
+        },
+        {
+          "hash": "sha256:45d41e349e92107f01c8b8b696201676eb9b5cf09efcb5fd41ad2ba60b4903d6",
+          "path": "images/c001_01.jpg",
+          "size": 5551
+        },
+        {
+          "hash": "sha256:fc23eff3d51106772153c7bf2c68b89da4434dad6321044d566b700ac3256fd2",
+          "path": "images/c001_02.jpg",
+          "size": 10584
+        },
+        {
+          "hash": "sha256:94e5a5e2986034ba8c6f666400d3c838ebd3063f9ff58286c34cd5d988428282",
+          "path": "images/c001_03.jpg",
+          "size": 7681
+        },
+        {
+          "hash": "sha256:983ea5894e2767c90187250f1b6401c1479fa1ef9b3ec6ff7a598f5299da0896",
+          "path": "images/c001_04.jpg",
+          "size": 23943
+        },
+        {
+          "hash": "sha256:34cfcfff060b5ad82d976b93b2c47187f663e3ca517ad302a29a146bd13bf8be",
+          "path": "images/c001_05.jpg",
+          "size": 12375
+        },
+        {
+          "hash": "sha256:0a9fab3d5ce3776d7a113d796566b556236a2b5d50b86670f8ffcec1a62ed2a4",
+          "path": "images/c002_01.jpg",
+          "size": 54053
+        },
+        {
+          "hash": "sha256:db7bf4c2edfc390575d74eca6c074fe4e029f059cb45275f2df78e0b10a84266",
+          "path": "images/c002_02.jpg",
+          "size": 79097
+        },
+        {
+          "hash": "sha256:01a59e24b2b49832b6f0fcd2d088f2151853b3422de30f09a3207a29c2d109ac",
+          "path": "images/c002_03.jpg",
+          "size": 113345
+        },
+        {
+          "hash": "sha256:531ca02b015437dcf58e365facd1a798e58119fcf666c00fd51756d0330647d5",
+          "path": "images/c003_01.jpg",
+          "size": 51079
+        },
+        {
+          "hash": "sha256:0bd1f6c64c2e6e20afd39a7794765324c265b839d0cca82706a1bc400b970ccc",
+          "path": "images/c003_02.jpg",
+          "size": 9489
+        },
+        {
+          "hash": "sha256:0f70f94d0fd44a4d4c13061604b29d944eeaffceffff6b350b855e6e1253d5b1",
+          "path": "images/c003_03.jpg",
+          "size": 16506
+        },
+        {
+          "hash": "sha256:b182326ad4614edcde8203e377ed74ed24d1d8679659786d34779e23540dd8b9",
+          "path": "images/c003_04.jpg",
+          "size": 10287
+        },
+        {
+          "hash": "sha256:37209e595b5239e522c9ee4b288ebce2e24e21e39af75c28e985604bec9b9ed5",
+          "path": "images/c003_05.jpg",
+          "size": 34628
+        },
+        {
+          "hash": "sha256:2a5fa4ea43020056dfb0e2b05c54c69b87149b02c19ebda6d6af9aaf703deba8",
+          "path": "images/c004_01.jpg",
+          "size": 15087
+        },
+        {
+          "hash": "sha256:c15590f938f13d1efc15840f02f09ed5524e1b90522db167bddee60e920e1f82",
+          "path": "images/c004_02.jpg",
+          "size": 38661
+        },
+        {
+          "hash": "sha256:3cfd7eb45b6865f7e4d1ebd63635f8e8bca5d088a23ddfe9b8192fb444c0635d",
+          "path": "images/c004_03.jpg",
+          "size": 26111
+        },
+        {
+          "hash": "sha256:79b0f1b2d293d6cec5507a9c7cc0a67f21f7ee3142d7c3ab6cd883955ca2e35a",
+          "path": "images/c004_04.jpg",
+          "size": 6329
+        }
+      ],
+      "id": "builtin",
+      "packHash": "sha256:d253b7948090cd14e89dd4a96df85a623ebb3a40c00a8b13fa1affd8de0509af",
+      "priority": 100,
+      "size": 526321,
+      "url": "packs/builtin/5c9368f05892/d253b7948090cd14e89dd4a96df85a623ebb3a40c00a8b13fa1affd8de0509af.zip",
+      "version": "5c9368f05892"
+    }
+  ],
+  "schemaVersion": 1
+}
