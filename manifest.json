@@ -1,6 +1,6 @@
 {
-  "appVersion": "10",
-  "generatedAt": "2026-12-09T06:12:24Z",
+  "appVersion": "11",
+  "generatedAt": "2026-12-09T06:13:55Z",
   "packs": [
     {
       "deps": [],
@@ -11,9 +11,9 @@
           "size": 20610
         },
         {
-          "hash": "sha256:b346a10f678eefe04d6be6cfcbc9cbbf82a964edf4ce347d8c7e28ec979d29f7",
+          "hash": "sha256:26481b735a12b612d4c5c5c2033ae998d90494d350a4794cc9c6de75c7b017a6",
           "path": "faults.json",
-          "size": 15340
+          "size": 15988
         },
         {
           "hash": "sha256:45d41e349e92107f01c8b8b696201676eb9b5cf09efcb5fd41ad2ba60b4903d6",
@@ -102,11 +102,11 @@
         }
       ],
       "id": "builtin",
-      "packHash": "sha256:d253b7948090cd14e89dd4a96df85a623ebb3a40c00a8b13fa1affd8de0509af",
+      "packHash": "sha256:150cbbf612d431ac980bfe90f19dc9a7a9c00a19a96f0b2b4355c65aee9d20e6",
       "priority": 100,
-      "size": 526321,
-      "url": "https://raw.githubusercontent.com/Banxiaxiala/rc-fault-data/main/packs/builtin/5c9368f05892/d253b7948090cd14e89dd4a96df85a623ebb3a40c00a8b13fa1affd8de0509af.zip",
-      "version": "5c9368f05892"
+      "size": 526385,
+      "url": "https://raw.githubusercontent.com/Banxiaxiala/rc-fault-data/main/packs/builtin/a8422db58d2d/150cbbf612d431ac980bfe90f19dc9a7a9c00a19a96f0b2b4355c65aee9d20e6.zip",
+      "version": "a8422db58d2d"
     }
   ],
   "schemaVersion": 1
