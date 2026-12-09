@@ -1,6 +1,6 @@
 {
-  "appVersion": "6",
-  "generatedAt": "2026-12-09T03:14:48Z",
+  "appVersion": "7",
+  "generatedAt": "2026-12-09T03:21:20Z",
   "packs": [
     {
       "deps": [],
@@ -105,7 +105,7 @@
       "packHash": "sha256:d253b7948090cd14e89dd4a96df85a623ebb3a40c00a8b13fa1affd8de0509af",
       "priority": 100,
       "size": 526321,
-      "url": "packs/builtin/5c9368f05892/d253b7948090cd14e89dd4a96df85a623ebb3a40c00a8b13fa1affd8de0509af.zip",
+      "url": "https://raw.githubusercontent.com/Banxiaxiala/rc-fault-data/main/packs/builtin/5c9368f05892/d253b7948090cd14e89dd4a96df85a623ebb3a40c00a8b13fa1affd8de0509af.zip",
       "version": "5c9368f05892"
     }
   ],
