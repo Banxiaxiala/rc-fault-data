@@ -3,15 +3,18 @@
 遥控器产线故障 & 异常案例查询工具的**数据仓库**。
 
 这个仓库里只有静态文件，没有任何后端代码、不需要服务器、不需要 GitHub Pages 或 Actions。
-车间的客户端程序（`产线故障查询_v2.5.exe`）直接用 HTTP GET 读这里的文件。
+车间的客户端程序（`产线故障查询_v2.7.exe`）直接用 HTTP GET 读这里的文件。
 
 ## 客户端要填的清单地址
 
+首选（国内实测可直连）：
+
 ```
-https://raw.githubusercontent.com/Banxiaxiala/rc-fault-data/main/manifest.json
+https://gcore.jsdelivr.net/gh/Banxiaxiala/rc-fault-data@main/manifest.json
 ```
 
-（已写进交付包 `02-交付/update-config.json`，车间机器装好自带。）
+`02-交付/update-config.json` 里预置了 4 条（gcore → testingcf → ghproxy.net → raw），
+车间机器装好自带。`raw.githubusercontent.com` 在国内会被 RST，只当最后兜底。
 
 ## 仓库结构
 
@@ -68,5 +71,8 @@ packs/
 
 - 仓库必须是 **public**（raw 地址匿名可读）。私有仓库的 raw 需要 token，客户端拿不到。
 - raw.githubusercontent.com 单文件上限 100 MB；现在整包 514 KB。
-- CDN 缓存约 5 分钟，`git push` 之后别指望立刻生效；客户端每次请求会带时间戳绕过缓存。
+- `manifest.json` 里的 `url` 字段仍是 raw 绝对地址（打包器「对外地址」没改），
+  客户端会按镜像模板自动换域，不需要改 `pub_base`。
+- CDN 缓存约 5 分钟（jsdelivr 镜像约 12 小时），`git push` 之后别指望立刻生效；
+  客户端每次请求清单会带时间戳绕过缓存。
 - 旧的包文件客户端会自己清理（每包保留最近 3 个版本），但**本仓库里可以只留最新一版**，历史用 git 自身记录就行。
