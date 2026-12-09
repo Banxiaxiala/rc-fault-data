@@ -461,10 +461,10 @@
     },
     {
       "id": "F041",
-      "equipment": "",
-      "problem": "",
+      "equipment": "1",
+      "problem": "1",
       "steps": [
-        ""
+        "1"
       ]
     }
   ]
