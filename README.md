@@ -3,15 +3,15 @@
 遥控器产线故障 & 异常案例查询工具的**数据仓库**。
 
 这个仓库里只有静态文件，没有任何后端代码、不需要服务器、不需要 GitHub Pages 或 Actions。
-车间的客户端程序（`产线故障查询_v2.3.exe`）直接用 HTTP GET 读这里的文件。
+车间的客户端程序（`产线故障查询_v2.4.exe`）直接用 HTTP GET 读这里的文件。
 
 ## 客户端要填的清单地址
 
 ```
-https://raw.githubusercontent.com/<用户名>/rc-fault-data/main/manifest.json
+https://raw.githubusercontent.com/Banxiaxiala/rc-fault-data/main/manifest.json
 ```
 
-（把 `<用户名>` 换成仓库真正所属的账号；这份地址也会写进交付包里的 `update-config.json`。）
+（已写进交付包 `02-交付/update-config.json`，车间机器装好自带。）
 
 ## 仓库结构
 
